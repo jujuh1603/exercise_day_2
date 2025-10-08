@@ -69,10 +69,10 @@ body {
   .hero__section {
     flex-direction: column-reverse;
     text-align: center;
-    padding: 20px;
-    width: 85%;
+    width: auto;
     background: #fff;
     margin: 0;
+    padding: 0;
   }
 
   .hero__cover {
