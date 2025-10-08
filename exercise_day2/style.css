@@ -1,0 +1,134 @@
+:root {
+  --background-color: #f5f5f5;
+  --color-text: #000000;
+  --color-title: #004225;
+  --color-button: #004225;
+  --font-page: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+  background-color: var(--background-color);
+  margin: 0;
+  font-family: var(--font-page);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.hero__section {
+  display: flex;
+  flex-direction: row; /* imagem à direita */
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  max-width: 1100px;
+  overflow: hidden;
+  padding: 30px;
+}
+
+.hero__text {
+  flex: 1;
+  color: var(--color-title);
+  padding-left: 5%;
+}
+
+.hero__title {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.hero__description {
+  font-size: 1rem;
+  color: var(--color-text);
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.hero__cover {
+  border-radius: 10px;
+  height: 45vh;
+  object-fit: cover;
+}
+
+/* Esconde no desktop */
+
+.hero__info,
+.hero__button {
+  display: none;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  body {
+    background-color: #eeeeee;
+    height: auto;
+  }
+
+  .hero__section {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 20px;
+    width: 85%;
+    background: #fff;
+    margin: 0;
+  }
+
+  .hero__cover {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
+
+  .hero__title {
+    font-size: 1.3rem;
+    margin-top: 15px;
+  }
+
+  .hero__description {
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+  }
+
+  /*Apenas quando mobile*/
+
+  .hero__info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  .hero__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero__icon {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+  }
+
+  .hero__label {
+    font-size: 0.85rem;
+    color: var(--color-text);
+  }
+
+  .hero__button {
+    display: inline-block;
+    background-color: var(--color-button);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .hero__button:hover {
+    background-color: #006d38;
+  }
+}
